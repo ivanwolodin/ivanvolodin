@@ -18,6 +18,9 @@
   --contacts-link: #007acc;
   --contacts-link-hover: #005f99;
   --contacts-accent: #007acc;
+
+  --talks-funfact-bg: #f9f9f9;
+  --talks-funfact-text: #555;
 }
 
 [data-theme="dark"] {
@@ -41,6 +44,9 @@
   --contacts-link-hover: #82c0ff;
   --contacts-accent: #4ea6ff;
   --contacts-card-bg: #1e1e1e;
+
+  --talks-funfact-bg: #2a2a2a;
+  --talks-funfact-text: #ccc;
 
   background-color: var(--bg);
   color: var(--text);

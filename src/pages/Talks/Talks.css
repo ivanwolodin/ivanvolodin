@@ -112,8 +112,8 @@
 
 .talks__funfact {
   font-style: italic;
-  color: #555;
-  background: #f9f9f9;
+  color: var(--talks-funfact-text);
+  background: var(--talks-funfact-bg);
   padding: 0.6rem 0.8rem;
   border-radius: 6px;
   line-height: 1.4;

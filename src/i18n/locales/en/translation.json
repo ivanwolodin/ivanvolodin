@@ -22,7 +22,7 @@
     "title": "About Me",
     "intro": "Hello! My name is Ivan Volodin. I work as a research scientist in the Laboratory of underground sequestration of carbon at the Institute of Continuous Media Mechanics, Ural Branch of the Russian Academy of Sciences.",
     "research": "My scientific interests include stability problems of ultrathin films with free interfaces in vibrational fields, solving evolutionary problems using lattice Boltzmann equations, as well as tackling numerical tasks with Python libraries such as",
-    "phd": "Currently, the main focus of my work is PhD thesis. Some of the tasks required for this have already been solved and published in Q2-level journals.",
+    "phd": "Currently, the main focus of my work is PhD thesis. Some of the tasks required for this have already been solved and published in Q1-Q2-level journals.",
     "challenge": "One of the most interesting scientific challenges at the moment is trying to bridge the gap between evolutionary non-isothermal problems for ultrathin films with free interfaces in vibrational fields and the lattice Boltzmann equation method.",
     "software": "Apart from my scientific career, I have spent a significant amount of time in commercial software development. I have worked as a backend developer (Python, Flask, FastAPI), and occasionally tackled frontend tasks (ReactJS).",
     "chess": "I also hold a FIDE Master title in chess. I was the Russian under-16 champion in 2009 and played for SK Heidelberg Handschuhsheim (2013–2014).",
@@ -30,7 +30,7 @@
   },
   "publications": {
     "title": "Selected publications",
-    "after_selected": "Not so many, but the last three were published in this year. Other papers can be found there:",
+    "after_selected": "Other papers can be found there:",
     "abstract": "Abstract",
     "items": [
     {
@@ -72,6 +72,22 @@
       "description": "The stability of thin liquid films under vertical vibrations and bottom heating is investigated.",
       "abstract": "We investigate the linear stability of an incompressible, viscous liquid thin film placed on a solid substrate subjected to vertical harmonic vibrations in the presence of gravity and a negative temperature gradient. The substrate oscillates with a finite frequency, compared to the viscous time and large amplitude, compared to the film thickness. By separating the governing equations into oscillatory (fast) and time-averaged (slow) components, we obtain an analytical solution for the oscillatory fields and represent their velocity structure through isolines of stream function. Averaging over the fast time scale yields a set of amplitude equations that describe the slow evolution of the free deformable surface. The stability analysis reveals that gravity and surface tension stabilise the interface, while van der Waals attraction and the imposed thermal gradient destabilise. Vertical vibrations may stabilise the surface: at low frequencies even large amplitudes fail to suppress the long-wave instability for moderate and high Marangoni numbers, whereas at moderate to high frequencies sufficiently strong vibrations stabilise the film across the entire wavenumber spectrum. For a huge values of Marangoni number small vibrations are ineffective, but when Marangoni number is small complete stabilisation is achieved at moderate frequencies for all amplitudes considered. Results obtained in limiting cases are consistent with the previous studies for isothermal and non-vibrated cases.",
       "doi": "10.1007/s12217-025-10201-8"
+    },
+    {
+      "id": "pub6",
+      "title": "Lattice Boltzmann simulation of interfacial dynamics induced by vertical vibrational force",
+      "journal": "Physics of Fluids – Vol. 38, article 092135 (2026)",
+      "description": "Interfacial surface dynamics between two immiscible liquids under the action of vertical vibrations is simulated using LBM.",
+      "abstract": "Two-phase flows with deformable interfaces under vibrational forcing arise in many engineering and geophysical applications, yet their simulation within the lattice Boltzmann framework remains largely unexplored. In particular, harmonic vertical vibrational forcing has not previously been incorporated explicitly into the lattice Boltzmann method. In the present work, lightweight modification of the phase-field lattice Boltzmann method is introduced to account for harmonic vertical vibrations acting on an extended deformable interface between immiscible fluids. Simulations are performed for a wide range of density and kinematic viscosity ratios. Simulations of the Rayleigh–Taylor instability demonstrate that vertical vibrations modify the characteristic wavelength of the most unstable perturbations. Without vibrations, the instability develops at the largest available scale, whereas vibrational forcing shifts the dominant wavelength toward shorter scales, indicating partial stabilization of long-wave modes. It is also shown that vertical vibrations can generate gravity–capillary waves at an initially flat interface. The predicted wavelengths agree well with the analytical dispersion relation. As vibrational acceleration increases, the wave amplitude grows until the wave-based description breaks down. Furthermore, sufficiently strong vibrational forcing can produce macroscopic phase redistribution, including upward transport of the heavier fluid against gravity. Both single-droplet dynamics and collective motion of a fluid layer are investigated, revealing a threshold vibrational parameter corresponding to the transition from interfacial oscillations to global fluid motion. For conditions close to experiments, the results indicate the possibility of vibrational stabilization of liquid layers and multilayer structures.",
+      "doi": "10.1063/5.0336810"
+    },
+    {
+      "id": "pub7",
+      "title": "Averaged Dynamics of Marangoni Convection in a Thin Liquid Film Under Vertical Vibrations",
+      "journal": "Microgravity Science and Technology – Vol. 38, article 5 (2026)",
+      "description": "The dynamics of a stiff system of differential equations describing the evolution of the thin-film interface and the temperature at the interface under the influence of vertical vibrations is investigated using the Py-PDE package.",
+      "abstract": "Nonlinear regimes of thermocapillary convection in a thin liquid film with a free surface resting on a rigid substrate subjected to vertical vibrations and imposed vertical temperature gradient are investigated. From the standpoint of interfacial stability, the system is governed by several competing mechanisms, namely gravitational, capillary, and vibrational forces, together with thermocapillary effects. The linear stability analysis demonstrates that gravity and capillary forces exert a stabilizing influence, whereas thermocapillary mechanism destabilizes the system. Within the adopted long-wave approximation, the vibrational mechanism is also found to have a stabilizing effect. A weakly nonlinear analysis is performed to characterize the system behavior in the vicinity of the instability threshold. It is shown that weak external vibrations increase the instability threshold, while sufficiently strong vibrations reduce it. The full averaged nonlinear system of governing equations is solved numerically using the Radau IIA integration scheme. The results reveal a pronounced sensitivity of the system to the amplitude of the initial perturbations. Increasing the perturbation amplitude is shown to promote destabilization, whereas larger perturbation wavenumbers enhance the stability of the system. Stability map is constructed for different values of the imposed temperature gradient. In addition, stability maps are obtained for various gravitational conditions, including microgravity and zero-gravity environments. It is demonstrated that vibrational forcing can stabilize the system even in the absence of gravity. The results of the nonlinear analysis of the averaged governing equations are consistent with the predictions of the previously obtained linear stability analysis while providing additional insight into the system dynamics beyond the linear instability threshold.",
+      "doi": "10.1007/s12217-026-10289-6"
     }
     ]
   },
@@ -88,7 +104,7 @@
       "presentations": [
         { "title": "Frozen wave simulation by the Lattice Boltzmann Method (spoken presentation) [In Russian]", "link": "https://storage.yandexcloud.net/presentations51294/%D0%9C%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%BE%D1%81%D1%82%D0%BD%D1%8B%D1%85%20%D0%B2%D0%BE%D0%BB%D0%BD%20%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D0%BE%D0%BC%20LBE%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA.pdf" }
       ],
-      "conferenceLink": "https://konf.ict.nsc.ru/ru/page/ym2019;jsessionid=C72C25C6170AECC0BB3A76E389CD1184",
+      "conferenceLink": "https://conf.nsc.ru/ym2019/ru/news",
       "funfact": "It was my very first offsite conference. I remember going there alone and meeting some truly wonderful people — Liza Zipunova and Ilya Pershin."
     },
     {
@@ -242,6 +258,34 @@
       ],
       "funfact": "As always in Yekaterinburg, it was peaceful and nice.",
       "conferenceLink": "https://conf.uran.ru/Default?cid=Umts"
+    },
+    {
+      "id": "talk16",
+      "title": "2nd Ural Youth Thermophysics Workshop",
+      "place": "Yekaterinburg, 2026",
+      "img": "/images/ekat2026.png",
+      "presentations": [
+        {
+          "title": "Simulation of Thermal Convection in a Porous Layer with Permeability Anisotropy (oral presentation) [In Russian]",
+          "link": "https://storage.yandexcloud.net/presentations51294/Convection_in_porous_with_anisotropy_Ekb_2026.pdf"
+        }
+      ],
+      "funfact": "To be honest, despite my great affection for Yekaterinburg and the cozy atmosphere of this conference, I felt somewhat melancholic this time. Perhaps it was the cold and windy weather, or maybe because I was there all by myself. I found myself eating jellied beef tongue and washing it down with beer. On the bright side, I had the pleasure of meeting Nikita Gibanov, a really great guy and an outstanding researcher in LBM and beyond.",
+      "conferenceLink": "https://conf.uran.ru/Default?cid=Umts"
+    },
+    {
+      "id": "talk17",
+      "title": "26th International Conference and Young Scientists School on Mathematical Modeling and Supercomputer Technologies",
+      "place": "Nizhny Novgorod, 2026",
+      "img": "/images/nizhniy2026.png",
+      "presentations": [
+        {
+          "title": "Numerical Modeling of Free-Surface Dynamics under Single-Frequency Vertical Vibrations Using the Lattice Boltzmann Method (oral presentation) [In Russian]",
+          "link": "https://storage.yandexcloud.net/presentations51294/LBM_multiphysics_vibrations_NN_2026.pptx"
+        }
+      ],
+      "funfact": "This was a very useful conference. It focused primarily on HPC, a field I would like to move into. There were relatively few fluid dynamics presentations, which made the experience feel fresh and interesting. I was particularly struck by the contrast between attending a regional conference and one with a more metropolitan feel. The difference in scale and level was noticeable in everything, from the coffee breaks and conference materials to the speakers themselves.",
+      "conferenceLink": "https://mmst.unn.ru/"
     }
   ]
 
